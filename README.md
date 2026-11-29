@@ -13,6 +13,7 @@ Rangkuman belajar dasar Python dari modul Santrikoding.
 8. Class dan Object (class_object.py)
 9. PIP dan Virtual Environments (pip_demo.py)
 10. Konfigurasi Environment/IDE (.vscode/settings.json, catatan_ide.md)
+11. README dan requirements.txt (README.md, requirements.txt)
 
 ## Cara Menjalankan
 1. Clone repositori ini
